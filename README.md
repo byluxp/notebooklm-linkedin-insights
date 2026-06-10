@@ -5,22 +5,23 @@ Este repositório centraliza a inteligência e a documentação do meu caderno t
 > 🌐 **Acesso Direto ao Caderno:** [Acesse o Notebook Completo aqui](https://notebooklm.google.com/notebook/d91d3081-893c-42ab-b7f0-44795b1ad965) para acessar o playbook detalhado, tabelas de especificações técnicas e fórmulas de ganchos.
 
 ---
+## 💻 Como foi criado esse notebook?  
 
-## 🎯 Contexto e Objetivos
+O material foi criado respondendo as perguntas chaves:  
+1. Como funciona o algoritmo do Linkedin atualmente?
+2. O que os Top Voices do Linkedin estão criando?
+3. Como criar conteúdo tech de forma a engajar na rede e atrair recrutadores?
+4. Entendendo como a plataforma funciona
 
-O LinkedIn consolidou sua transição para uma plataforma orientada por Inteligência Artificial, abandonando o antigo modelo de grafo social (onde conexões diretas ditavam o alcance) para priorizar um **grafo de interesses e autoridade temática**. 
+### Fontes iniciais: 
+[Segredos do Algoritmo - Post do Linkedin](https://www.linkedin.com/pulse/os-segredos-do-algoritmo-linkedin-para-2025-michelle-lima-ffuyf/?originalSubdomain=pt)  
+[Algoritmo do Linkedin - Post de Snoy](https://snov.io/blog/br/algoritmo-do-linkedin/)  
+[Linkedin 2026 - Como montar um perfil poderoso - Vídeo do Youtube](https://www.youtube.com/watch?v=rH_k0HX1SHs)  
+[Linkedin 2026 - Como fazer um bom perfil - Video do Youtube](https://www.youtube.com/watch?v=qimzYxH-E5c)    
 
-Neste cenário, produzir conteúdo sem entender a engenharia de distribuição da plataforma resulta em esforço sem visibilidade.
-
-### **Objetivos de Estudo com este Material:**
-*   **Decodificar o Algoritmo:** Compreender os critérios técnicos que ativam a distribuição orgânica e entender o comportamento do novo motor unificado do LinkedIn.
-*   **Dominar SEO para Perfil (Engenharia de Perfil):** Aprender a emitir os sinais de credibilidade corretos para ser priorizado tanto nas buscas de recrutadores quanto na distribuição de posts.
-*   **Otimização de Formatos (Estratégia Full Stack/Dados):** Identificar as métricas que realmente importam em 2026 (como *Dwell Time* e *Saves*) e aplicá-las em formatos de alto impacto (Carrosséis PDF, Vídeo Nativo e Texto estruturado).
-*   **Posicionamento Passivo:** Aplicar metodologias estruturadas (como o método CAR) para converter competência técnica em evidência visual, atraindo recrutadores da área de tecnologia.
-
----
-
-## 🧠 O que você vai encontrar no Notebook
+### Realizado Deep Research para adicionar fontes com assuntos relativos ao tema.  
+---  
+## 🧠 O que foi aprendido pelo Notebook
 
 ### 1. Decodificando o Algoritmo 360Brew
 Entenda o novo "cérebro" unificado do LinkedIn. Descubra como a plataforma prioriza o grafo de interesses e o que essa mudança representa para a sua visibilidade e indexação de conteúdo.
@@ -45,13 +46,5 @@ Mapeamento das novas penalidades automáticas aplicadas pela plataforma: engajam
 
 ---
 
-## 💡 Tópicos Avançados Abordados no Playbook
-*   Como aplicar a **"Janela de Ouro" de 90 minutos** logo após a publicação.
-*   Como o motor de IA mapeia o seu **"DNA de Tópico"** para entregar seus posts à bolha certa (ex: Dados e Desenvolvimento).
-*   Fórmulas de ganchos de escrita estruturada para prender a atenção do usuário no scroll do feed.
-
----
-
 ## 🛠️ Tecnologias e Metodologia
-*   **Google NotebookLM:** Como motor de RAG (Retrieval-Augmented Generation) para ancoragem e consulta rápida da base de dados do algoritmo.
-*   **Análise de Dados Comportamentais:** Aplicação dos conceitos de UX e métricas de retenção para otimização de texto e imagens.
+*   **Google NotebookLM:** Como motor de pesquisa e análise de dados para criação de estratégias de desenvolvimento de perfis do Linkedin
