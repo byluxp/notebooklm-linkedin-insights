@@ -2,7 +2,7 @@
 
 Este repositório centraliza a inteligência e a documentação do meu caderno temático focado na nova arquitetura do algoritmo do LinkedIn. O material reúne insights baseados em análise de dados de milhões de publicações e relatórios de especialistas globais para decodificar as novas regras de alcance e autoridade na rede.
 
-> 🌐 **Acesso Direto ao Caderno:** [Acesse o Notebook Completo aqui](https://notebooklm.google.com/notebook/d91d3081-893c-42ab-b7f0-44795b1ad965) para acessar o playbook detalhado, tabelas de especificações técnicas e fórmulas de ganchos.
+> 🌐 **Acesso Direto ao Caderno:** [Acesse o Notebook Completo aqui](https://notebooklm.google.com/notebook/d91d3081-893c-42ab-b7f0-44795b1ad965) para acessar o notebook detalhado, tabelas de especificações técnicas e fórmulas de ganchos.
 
 ---
 ## 💻 Como foi criado esse notebook?  
@@ -48,3 +48,8 @@ Mapeamento das novas penalidades automáticas aplicadas pela plataforma: engajam
 
 ## 🛠️ Tecnologias e Metodologia
 *   **Google NotebookLM:** Como motor de pesquisa e análise de dados para criação de estratégias de desenvolvimento de perfis do Linkedin
+
+---
+
+### 🔗 Link para meu Linkedin:   
+Estou aplicando as métricas estudadas no meu perfil: [Lucila Cardoso - Linkedin](https://www.linkedin.com/in/lucila-cardoso/)
